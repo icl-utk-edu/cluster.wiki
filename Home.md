@@ -17,5 +17,4 @@ ICL maintains a number of in-house research systems for use by internal projects
 * [Getting an account](https://admin.icl.utk.edu/acctmgr/apply.html)
 * [Setting and resetting your password](https://admin.icl.utk.edu/acctmgr/reset0.html)
 * [System inventory](https://admin.icl.utk.edu/inventory/) use your LDAP password to login
-* [Research Software](Research%20Software)
 * [Data backup](Data%20Backup)
