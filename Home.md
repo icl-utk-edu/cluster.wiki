@@ -2,15 +2,15 @@
 
 ICL maintains a number of in-house research systems for use by internal projects.
 
-[Main Cluster](Main%20Cluster)
+[Main Cluster](Main%20Cluster) - This is an umbrella login node which hosts many stand-alone and cluster systems.
 
-[Saturn Cluster](Saturn%20Cluster) - The front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some Saturn nodes. 
+[Saturn Cluster](Saturn%20Cluster) - This front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some nodes. 
 
-[Phi Cluster](Phi%20Cluster) - a 72-node compute cluster [phi.icl.utk.edu](Phi%20Cluster). The Phi cluster is a homogeneous QDR Infiniband distributed memory cluster with 864 Intel CPU cores and 1.7TB of RAM.
+[Phi Cluster](Phi%20Cluster) - a 72-node compute cluster with 864 Intel CPU cores, 1.7TB of RAM, and a QDR Infiniband interconnect.
 
 [Tellico Cluster](Tellico%20Cluster) - A four-node IBM Power9 cluster with V100 accelerators and a 300TB GPFS cluster filesystem.
 
-[Stand-alone Systems](Stand-alone%20Systems) - Many stand-alone systems provide access to new CPU architectures and compute accelerators like GPUs and Intel Xeon Phi. A list of systems and their capabilities is available on the [ICL system inventory page](https://admin.icl.utk.edu/inventory/) (use your LDAP password to login).
+[Stand-alone Systems](Stand-alone%20Systems) - Many stand-alone systems provide access to interesting CPU and GPU architectures. A list of systems and their capabilities is available on the [ICL system inventory page](https://admin.icl.utk.edu/inventory/) (use your LDAP password to login).
 
 ## General Resources
 
