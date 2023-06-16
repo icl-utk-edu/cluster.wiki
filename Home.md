@@ -26,4 +26,4 @@ ICL maintains a number of in-house research systems for use by internal and coll
 | [Saturn Cluster](Saturn-Cluster) | saturn.icl.utk.edu | Scientific Linux 7 | 31 | This front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some nodes. |
 | [Phi Cluster](Phi-Cluster) | phi.icl.utk.edu | CentOS 7.9 | 64 | 864 Intel CPU cores, 1.7TB of RAM, and a QDR Infiniband interconnect. |
 | Tellico Cluster | tellico.icl.utk.edu | Redhat 7.9 | 4 | IBM Power9 cluster with V100 accelerators and a 300TB GPFS cluster filesystem. |
-| Stand-alone Systems | See [ICL system inventory page](https://admin.icl.utk.edu/inventory/) | Various | ~ 10 | Provide access to interesting CPU and GPU architectures.|
+| Stand-alone Systems | See [ICL system inventory page](https://admin.icl.utk.edu/inventory/) | Various | ~10 | Provide access to interesting CPU and GPU architectures.|
