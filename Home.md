@@ -16,7 +16,7 @@ ICL maintains a number of in-house research systems for use by internal and coll
 
 ## Available Computer Systems
 
-| Cluster | Login Node | OS Version | Nodes | CPU | GPU | Notes |
+| Cluster | Login Node | OS Version | Nodes | Notes |
 | ---- | ---- | ---- | ---- | ---- |
 | Main Cluster | login.icl.utk.edu | Rocky Linux 9 | ~20 | This is an umbrella login environment which provides access to many stand-alone and cluster systems. |
 |  | leconte.icl.utk.edu | Rocky Linux 9 | 1 | NVidia DGX V100 |
