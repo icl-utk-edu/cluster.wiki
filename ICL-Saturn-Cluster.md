@@ -1,16 +1,4 @@
-% SATURN(7) Version 1.0 | saturn.icl.utk.edu Users Manual
-% Aurelien Bouteiller
-% January 2018
-
-NAME
-====
-
 Saturn - the _saturn.icl.utk.edu_ clusters, at the Innovative Computing Laboratory (ICL), The University of Tennessee.
-
-SYNOPSYS
-========
-
-[TOC]
 
 DESCRIPTION
 ===========
