@@ -1,12 +1,18 @@
 # ICL Cluster User's Manual
 
-ICL maintains a number of in-house research systems for use by internal projects.
+ICL maintains a number of in-house research systems for use by internal and collaborative projects.
 
 ## General Information
 
 * [Getting Started](Getting-Started)
+Cluster Storage
+Data Backup
+Compiling Software
+Software Modules
+Software Information
 
 
+## Available Computer Systems
 
 [Main Cluster](Main%20Cluster) - This is an umbrella login environment which provides access to many stand-alone and cluster systems.
 
