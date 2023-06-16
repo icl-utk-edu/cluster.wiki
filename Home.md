@@ -2,7 +2,7 @@
 
 ICL maintains a number of in-house research systems for use by internal projects.
 
-The Saturn cluster consists of a front-end node (saturn.icl.utk.edu) and a number of compute clusters behind this front-end which are designed primarily for distributed memory projects.  GPU accelerators are also available on some Saturn nodes. More information is available at [Saturn cluster](Saturn Cluster).
+The Saturn cluster consists of a front-end node (saturn.icl.utk.edu) and a number of compute clusters behind this front-end which are designed primarily for distributed memory projects.  GPU accelerators are also available on some Saturn nodes. More information is available at [Saturn cluster](Saturn%20Cluster).
 
 Many stand-alone systems provide access to new CPU architectures and compute accelerators like GPUs and Intel Xeon Phi. A list of systems and their capabilities is available on the [ICL system inventory page](https://admin.icl.utk.edu/inventory/) (use your LDAP password to login).
 
