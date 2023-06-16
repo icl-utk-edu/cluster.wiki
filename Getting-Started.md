@@ -2,7 +2,7 @@ If you are unfamiliar with computing in a distributed memory environment, you wi
 
 ## 1. Logging into ICL systems
 
-To use any ICL systems, you will first need to obtain an account by submitting an <a href="https://admin.icl.utk.edu/accmgr/apply.html">account application</a>. Once you have received the verification email, you will be able to [log into](Connecting) any of the [available systems](Home) via SSH.
+To use any ICL systems, you will first need to obtain an account by submitting an <a href="https://admin.icl.utk.edu/acctmgr/apply.html">account application</a>. Once you have received the verification email, you will be able to [log into](Connecting) any of the [available systems](Home) via SSH.
 
 ## 2. Using the Shell ##
 
