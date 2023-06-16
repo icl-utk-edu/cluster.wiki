@@ -26,7 +26,7 @@ There are three classes of disk storage on the cluster: home directory, scratch,
 
 ## 6. Installing Software ##
 
-Most software is installed and Newton by compiling the code from source. You may request installation of packages; these requests will be fulfilled when the system maintainers deem the software in question to have a sufficiently wide user base. Software for personal use may be installed in your home directory. 
+Most software is installed by compiling the code from source. You may request installation of packages; these requests will be fulfilled when the system maintainers deem the software in question to have a sufficiently wide user base. Software for personal use may be installed in your home directory. 
 
 ## 7. Using the Batch System ##
 

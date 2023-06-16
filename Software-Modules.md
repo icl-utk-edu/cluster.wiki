@@ -10,7 +10,7 @@ When using a Linux or unix-like system, there are a number of shell variables an
 
 In addition to environment variables, the shell also has command aliases.  You can list these with the "alias" command.
 
-In the course of your work on Newton systems, you may want to modify these variables or aliases.  For instance, if you want to execute the command "R" that is located at /data/apps/R/R-2.11.1/bin/R, you would either have to type in the full path each time, or you could add the directory /data/apps/R/R-2.11.1/bin/ to your environment's $PATH variable.  While it is possible to directly modify the variables and shell aliases, we offer an better system, know as "Modules".
+In the course of your work on ICL systems, you may want to modify these variables or aliases.  For instance, if you want to execute the command "R" that is located at /data/apps/R/R-2.11.1/bin/R, you would either have to type in the full path each time, or you could add the directory /data/apps/R/R-2.11.1/bin/ to your environment's $PATH variable.  While it is possible to directly modify the variables and shell aliases, we offer an better system, know as "Modules".
 
 ## Modules ##
 
