@@ -12,7 +12,7 @@ ICL maintains a number of in-house research systems for use by internal projects
 
 [Stand-alone Systems](Stand-alone%20Systems) - Many stand-alone systems provide access to new CPU architectures and compute accelerators like GPUs and Intel Xeon Phi. A list of systems and their capabilities is available on the [ICL system inventory page](https://admin.icl.utk.edu/inventory/) (use your LDAP password to login).
 
-## Important researcher links
+## General Resources
 
 * [Getting an account](https://admin.icl.utk.edu/acctmgr/apply.html)
 * [Setting and resetting your password](https://admin.icl.utk.edu/acctmgr/reset0.html)
