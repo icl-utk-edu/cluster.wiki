@@ -6,7 +6,7 @@ ICL maintains a number of in-house research systems for use by internal projects
 
 [Saturn Cluster](Saturn%20Cluster) - This front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some nodes. 
 
-[Phi Cluster](Phi%20Cluster) - a 72-node compute cluster with 864 Intel CPU cores, 1.7TB of RAM, and a QDR Infiniband interconnect.
+[Phi Cluster](Phi%20Cluster) - A 72-node cluster with 864 Intel CPU cores, 1.7TB of RAM, and a QDR Infiniband interconnect.
 
 [Tellico Cluster](Tellico%20Cluster) - A four-node IBM Power9 cluster with V100 accelerators and a 300TB GPFS cluster filesystem.
 
