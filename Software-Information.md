@@ -1,12 +1,9 @@
 
-
-# Newton Software #
-
-There is a large amount of software installed on Newton system for the benefit of all users.  If you do not see the software that you need, you have the option of installing the software into your personal home directory or requesting that the administrators include the software in the list of globally install software. We are generally happy to install any software that would be of use to more than one user on the system.  To determine if a software package is currently installed, you will need to search two locations:
+There is a large amount of software installed on ICL system for the benefit of all users.  If you do not see the software that you need, you have the option of installing the software into your personal home directory or requesting that the administrators include the software in the list of globally install software. We are generally happy to install any software that would be of use to more than one user on the system.  To determine if a software package is currently installed, you will need to search two locations:
 
 ## Software modules ##
 
-Many scientific tools are installed and managed through the Modules system.  You can see this software by executing the "module avail" command.  For more information, see ManagingYourEnvironmentWithModules.
+Many scientific tools are installed and managed through the Modules system.  You can see this software by executing the "module avail" command.  For more information, see [Software Modules](Software-Modules).
 
 ## The system's software package list  ##
 
