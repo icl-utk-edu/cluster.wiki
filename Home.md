@@ -4,7 +4,7 @@ ICL maintains a number of in-house research systems for use by internal projects
 
 [Main Cluster](Main%20Cluster)
 
-[Saturn](Saturn%20Cluster) - The front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some Saturn nodes. 
+[Saturn Cluster](Saturn%20Cluster) - The front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some Saturn nodes. 
 
 [Phi Cluster](Phi%20Cluster) - a 72-node compute cluster [phi.icl.utk.edu](Phi%20Cluster). The Phi cluster is a homogeneous QDR Infiniband distributed memory cluster with 864 Intel CPU cores and 1.7TB of RAM.
 
