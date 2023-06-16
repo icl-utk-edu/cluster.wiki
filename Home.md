@@ -2,7 +2,7 @@
 
 ICL maintains a number of in-house research systems for use by internal projects.
 
-[Methane Cluster](General%20Cluster) - This is an umbrella login environment which provides access to many stand-alone and cluster systems.
+[Main Cluster](Main%20Cluster) - This is an umbrella login environment which provides access to many stand-alone and cluster systems.
 
 [Saturn Cluster](Saturn%20Cluster) - This front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some nodes. 
 
