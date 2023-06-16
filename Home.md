@@ -6,14 +6,14 @@ The Saturn cluster consists of a front-end node (saturn.icl.utk.edu) and a numbe
 
 Many stand-alone systems provide access to new CPU architectures and compute accelerators like GPUs and Intel Xeon Phi. A list of systems and their capabilities is available on the [ICL system inventory page](https://admin.icl.utk.edu/inventory/) (use your LDAP password to login).
 
-ICL also maintains a 72-node compute cluster [phi.icl.utk.edu](Phi Cluster). The Phi cluster is a homogeneous QDR Infiniband distributed memory cluster with 864 Intel CPU cores and 1.7TB of RAM.
+ICL also maintains a 72-node compute cluster [phi.icl.utk.edu](Phi%20Cluster). The Phi cluster is a homogeneous QDR Infiniband distributed memory cluster with 864 Intel CPU cores and 1.7TB of RAM.
 
 ## Important researcher links
 
-* [Saturn cluster](Saturn Cluster)
-* [Phi cluster](Phi Cluster)
+* [Saturn cluster](Saturn%20Cluster)
+* [Phi cluster](Phi%20Cluster)
 * [Getting an account](https://admin.icl.utk.edu/acctmgr/apply.html)
 * [Setting and resetting your password](https://admin.icl.utk.edu/acctmgr/reset0.html)
 * [System inventory](https://admin.icl.utk.edu/inventory/) use your LDAP password to login
-* [Research Software](Research Software)
-* [Data backup](Data Backup)
+* [Research Software](Research%20Software)
+* [Data backup](Data%20Backup)
