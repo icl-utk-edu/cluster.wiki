@@ -17,7 +17,7 @@ ICL maintains a number of in-house research systems for use by internal and coll
 ## Available Computer Systems
 
 | Cluster | Login Node | OS Version | Nodes | Notes |
------------------------------------------------------
+| ---- | ---- | ---- | ---- | ---- |
 | Main Cluster | login.icl.utk.edu | RockyLinux 9 | ~20 | This is an umbrella login environment which provides access to many stand-alone and cluster systems. |
 | [Saturn Cluster](Saturn-Cluster) | saturn.icl.utk.edu | Scientific Linux 7 | ~30 | This front-end node (saturn.icl.utk.edu) provides access to a multiple compute clusters which are designed primarily for distributed memory projects.  GPU accelerators are also available on some nodes. |
 | [Phi Cluster](Phi-Cluster) | phi.icl.utk.edu | CentOS 7.9 | 64 | 864 Intel CPU cores, 1.7TB of RAM, and a QDR Infiniband interconnect. |
