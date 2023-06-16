@@ -6,11 +6,11 @@ There are three classes of disk storage on the cluster: home directory, scratch,
 
 ## Home directory  ##
 
-Home directory storage is located at /lustre/home.  Storage use is limited to 40 GB per user by default but can be increased on request. This file system is globally available and is intended to house source code, binaries, and other relatively small files.  Data in the home directories is backed up nightly (see DataBackup). Users may check their home directory utilization using the "quota" command: <code>quota -v $USER</code>.
+Home directory storage is located at /home.  Storage use is limited to 40 GB per user by default but can be increased on request. This file system is globally available and is intended to house source code, binaries, and other relatively small files.  Data in the home directories is backed up nightly (see [Data Backup](Data-Backup)). Users may check their home directory utilization using the "df" command: <code>df -h ~/</code>.
 
 ## Scratch space ##
 
-There are two types of scratch space: local and global. Each worker node has a locally attached disk that is available for temporary storage during the execution of a job.  The location of this directory is stored in the $TMPDIR environment variable.  Available space is on the order of 100GB.  Access to this space is only possible during the execution of the job on that compute node. Local scratch storage is not backed up.
+There are two types of scratch space: local and global. Each worker node has a locally attached disk that is available for temporary storage during the execution of a job.  The location of this directory is /tmp/.  Available space is on the order of 100GB.  Access to this space is only possible during the execution of the job on that compute node. Local scratch storage is not backed up.
 
 Global scratch space is available at /lustre/scratch.  This is a single storage space that is visible on all cluster nodes.  To use this space you should create a subdirectory here using your username, and store files under this directory.  Files which have not been modified in the past month may be automatically deleted from this storage location. 
 
