@@ -5,11 +5,10 @@ ICL maintains a number of in-house research systems for use by internal and coll
 ## General Information
 
 * [Getting Started](Getting-Started)
-Cluster Storage
-Data Backup
-Compiling Software
-Software Modules
-Software Information
+* [Software Modules](Software-Modules)
+* [Software Information](Software-Information)
+* [Cluster Storage](Cluster-Storage)
+   * [Data Backup](Data-Backup)
 
 
 ## Available Computer Systems
