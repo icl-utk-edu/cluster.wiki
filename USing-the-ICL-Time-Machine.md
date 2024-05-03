@@ -4,8 +4,6 @@ We provide a network-based Time Machine backup service for Apple computers that 
 
 ## Configuring ICL Time Machine
 
-The ICL Time Machine services uses your global ICL account username and password.  If you do not have an ICL username, you can [apply for an account](https://admin.icl.utk.edu/acctmgr/apply.html). You will also need to have an ICL password set up. You can set or reset your ICL password at https://admin.icl.utk.edu/acctmgr/reset0.html.
-
 ### Initial setup
 On your computer, you need to make a one-time connection to the backup server by going to the "Go" menu in the top bar of the MacOS X finder and selecting "Connect to server".  Then type in the server URL `afp://timemachine.icl.utk.edu/` and connect.
 
