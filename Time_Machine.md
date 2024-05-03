@@ -4,6 +4,8 @@ We provide a network-based Time Machine backup service for Apple computers that 
 
 ## Configuring ICL Time Machine
 
+First, you will need to contact help@icl.utk.edu to get a username and password for the backup system.
+
 ### Initial setup
 On your computer, you need to make a one-time connection to the backup server by going to the "Go" menu in the top bar of the MacOS X finder and selecting "Connect to server".  Then type in the server URL `afp://timemachine.icl.utk.edu/` and connect.
 
@@ -11,7 +13,7 @@ On your computer, you need to make a one-time connection to the backup server by
 
 ![Screen Shot 2017-12-11 at 1.13.26 PM.png](https://bitbucket.org/repo/9Lxkx8/images/3476349116-Screen%20Shot%202017-12-11%20at%201.13.26%20PM.png)
 
-It will ask for your ICL username and password.  If authentication is successful, a new window will pop up with the new storage are mounted.  You can close this window.
+It will ask for your username and password.  If authentication is successful, a new window will pop up with the new storage are mounted.  You can close this window.
 
 ### Configure Time Machine
 Once connected to the server, open the Time Machine preferences and turn on Time Machine. Click on "Select backup disk" and select the "Time Machine" disk that corresponds to the server connection that you just created.  At this point, your backup should be configured and the computer will initiate the first backup in a few minutes.
