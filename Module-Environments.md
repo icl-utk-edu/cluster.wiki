@@ -1,11 +1,8 @@
-== This feature is currently being tested ==
-
-The new module systems implements software modules into self-consistent groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  To test the new software module environments on the ICL clusters, you need to `source` a setup script into your shell: `source /apps/spacks/2025-04-15/lmod.sh`. This will automatically load the default environment `env/gcc12-cuda12`.  You can then load software packages in the normal fashion:
+The software module system consists of self-consistent software groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  The system automatically loads the environment `env/gcc12-cuda12` on login.  You can then load software packages in the normal fashion:
 
 ```shell
-[ICL:methane ~]$ source /apps/spacks/2025-04-15/lmod.sh 
 [ICL:methane ~]$ module avail
------------------------ /apps/spacks/2025-04-15/share/spack/modules/gcc12-cuda12/linux-rocky9-x86_64 -----------------------
+----------------------- /apps/spacks/2025-08-22/share/spack/modules/gcc12-cuda12/linux-rocky9-x86_64 -----------------------
    amd-aocl/5.0                              kokkos/4.4.01                   py-distro/1.8.0
    amdblis/5.0                               krb5/1.21.3                     py-docutils/0.20.1
    amdfftw/5.0                               libbsd/0.12.2                   py-editables/0.5
@@ -54,7 +51,7 @@ The following have been reloaded with a version change:
 If you want to see in detail how each environment and software package is configured, you can use the spack interface to see this information:
 
 ```
-[ICL:methane ~]$ source /apps/spacks/2025-04-15/share/spack/setup-env.sh
+[ICL:methane ~]$ source /apps/spacks/2025-08-22/share/spack/setup-env.sh
 [ICL:methane ~]$ spack env activate gcc12-cuda12
 [ICL:methane ~]$ spack find -v
 ==> In environment gcc12-cuda12
