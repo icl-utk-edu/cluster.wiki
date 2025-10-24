@@ -1,4 +1,4 @@
-The software module system consists of self-consistent software groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  The system automatically loads the environment `env/gcc12-cuda12` on login.  You can then load software packages in the normal fashion:
+The software module system consists of self-consistent software groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  The system automatically loads the environment `env/gcc12-cuda12-openblas` on login.  You can then load software packages in the normal fashion:
 
 ```shell
 [ICL:methane ~]$ module avail
@@ -26,18 +26,22 @@ To view the other available software environments:
 
 ```shell
 [ICL:methane ~]$ module avail env
------------------------ /apps/spacks/2025-04-15/share/spack/modules/gcc11-cuda12/linux-rocky9-x86_64 -----------------------
-   py-virtualenv/20.26.5    python-venv/1.0
+------------------ /apps/spacks/2025-08-22/share/spack/modules/gcc12-cuda12-openblas/linux-rocky9-x86_64 -------------------
+   python-venv/1.0
 
-------------------------------------- /apps/spacks/2025-04-15/share/spack/modules/envs -------------------------------------
-   env/gcc11-cuda11    env/gcc11-cuda12 (L)    env/gcc12-cuda12 (D)    env/gcc13-cuda12    env/gcc14-cuda12
-
+------------------------------------- /apps/spacks/2025-08-22/share/spack/modules/envs -------------------------------------
+   env/gcc11-cuda11-aocl        env/gcc12-cuda12-aocl              env/gcc14-cuda12-mkl
+   env/gcc11-cuda11-mkl         env/gcc12-cuda12-mkl               env/gcc14-cuda12-openblas
+   env/gcc11-cuda11-openblas    env/gcc12-cuda12-openblas (L,D)    env/oneapi2024-cuda12-mkl
+   env/gcc11-cuda12-aocl        env/gcc13-cuda12-aocl              env/oneapi2024-cuda12-openblas
+   env/gcc11-cuda12-mkl         env/gcc13-cuda12-mkl
+   env/gcc11-cuda12-openblas    env/gcc13-cuda12-openblas
 ```
 
 One advantage of the environments is that you can switch between environments and all loaded modules (if available) will be switched to be compatible with the new environment:
 
 ```shell
-[ICL:methane ~]$ module switch env/gcc11-cuda12
+[ICL:methane ~]$ module switch env/gcc11-cuda12-mkl
 
 Due to MODULEPATH changes, the following have been reloaded:
   1) cuda/12.6.2      4) libevent/2.1.12     7) libpciaccess/0.17    10) numactl/2.0.18    13) rdma-core/52.0    16) xz/5.4.6
@@ -52,9 +56,9 @@ If you want to see in detail how each environment and software package is config
 
 ```
 [ICL:methane ~]$ source /apps/spacks/2025-08-22/share/spack/setup-env.sh
-[ICL:methane ~]$ spack env activate gcc12-cuda12
+[ICL:methane ~]$ spack env activate gcc12-cuda12-openblas
 [ICL:methane ~]$ spack find -v
-==> In environment gcc12-cuda12
+==> In environment gcc12-cuda12-openblas
 ==> 87 root specs
 [+] amd-aocl +openmp
 [+] aocc +license-agreed
