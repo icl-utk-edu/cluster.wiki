@@ -1,4 +1,4 @@
-The software module system consists of self-consistent software groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  The system automatically loads the environment `env/gcc12-cuda12-openblas` on login.  You can then load software packages in the normal fashion:
+The software module system consists of self-consistent software groups which ensure that no conflicts exist between software packages or their dependencies.  This allows all software modules to be loaded at once. By loading a software environment via `module load env/env_name`, the software in the environment is added to the available software that you can `module load`.  The naming scheme for the environment is "env/compiler-cudaversion-blas". The system automatically loads the environment `env/gcc12-cuda12-openblas` on login.  You can then load software packages in the normal fashion:
 
 ```shell
 [ICL:methane ~]$ module avail
