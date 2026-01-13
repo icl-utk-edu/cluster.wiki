@@ -7,7 +7,7 @@ We provide a network-based Time Machine backup service for Apple computers that 
 First, you will need to contact help@icl.utk.edu to get a username and password for the backup system.
 
 ### Initial setup
-On your computer, you need to make a one-time connection to the backup server by going to the "Go" menu in the top bar of the MacOS X finder and selecting "Connect to server".  Then type in the server URL `afp://timemachine.icl.utk.edu/` and connect.
+On your computer, you need to make a one-time connection to the backup server by going to the "Go" menu in the top bar of the MacOS X finder and selecting "Connect to server".  Then type in the server URL `smb://timemachine.icl.utk.edu/` and connect.
 
 <!--
 ![Screen Shot 2017-12-11 at 1.12.31 PM.png](https://bitbucket.org/repo/9Lxkx8/images/710100624-Screen%20Shot%202017-12-11%20at%201.12.31%20PM.png)
